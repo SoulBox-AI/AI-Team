@@ -1,0 +1,91 @@
+{
+  "workflow_versioning_system": {
+    "descripcion": "Sistema para rastrear cambios en outputs (S_A, S_B, S_final) y framework del Sintetista, combinando métricas técnicas (% texto) con narrativas filosóficas/históricas para estudios técnico-científicos.",
+    "formato": "vX.Y.Z - Etiqueta HITL: Descripción narrativa",
+    "reglas": [
+      {
+        "nivel": "MAJOR (X)",
+        "increment": "X+1.0.0",
+        "definicion": "Cambios fundamentales en tesis, propósito o estructura.",
+        "criterios": [
+          "Texto modificado >25%.",
+          "Tesis o conclusiones alteradas.",
+          "Propósito/alcance cambiado.",
+          "Transición de etapa (e.g., draft → review).",
+          "Integración de evidencia contradictoria."
+        ],
+        "ejemplo": "v2.0.0 - HITL: Pivote de 'IA negativa' a 'IA contexto-dependiente'."
+      },
+      {
+        "nivel": "MINOR (Y)",
+        "increment": "x.Y+1.0",
+        "definicion": "Expansión de contenido o reestructuración moderada.",
+        "criterios": [
+          "Texto modificado 5-25%.",
+          "Nuevos ejemplos o evidencia de apoyo.",
+          "Reorganización sin cambio de tesis.",
+          "Fortalecimiento de argumentos existentes."
+        ],
+        "ejemplo": "v1.4.0 - HITL: Añadida evidencia cultural y reorganización temática."
+      },
+      {
+        "nivel": "PATCH (Z)",
+        "increment": "x.y.Z+1",
+        "definicion": "Mejoras superficiales sin cambios sustanciales.",
+        "criterios": [
+          "Texto modificado <5%.",
+          "Sin nuevos claims o argumentos.",
+          "Sin modificaciones estructurales.",
+          "Correcciones factuales o gramaticales."
+        ],
+        "ejemplo": "v1.4.2 - HITL: Confirmado reasoning filosófico y añadido plan de stress test."
+      }
+    ],
+    "log_estructura": {
+      "version_anterior": "Referencia a versión base (e.g., v1.4.1).",
+      "timestamp": "Fecha/hora (e.g., 2025-09-15T13:41:00Z).",
+      "contributor": "IA (instancia A/B, equipo creativo/analítico) o HITL.",
+      "changes_summary": {
+        "content_percentage_modified": "Porcentaje de texto cambiado (e.g., 12%).",
+        "structural_changes": "Descripción (e.g., 'Fusión de secciones').",
+        "new_claims_added": "Número de nuevos claims (e.g., 1).",
+        "factual_corrections": "Número de correcciones (e.g., 0)."
+      },
+      "reasoning": "Narrativa técnica explicando impacto (e.g., 'Añadida conexión ética').",
+      "philosophical_significance": "Reflexión sobre valores o dinámicas (e.g., 'Refleja tensión entre progreso técnico y equidad').",
+      "verification_flags": "Aspectos para validar con Perplexity/PubMed (e.g., 'Validar conexión ética').",
+      "next_ai_context": "Instrucciones para siguiente equipo (e.g., 'Equipo Perplexity: verificar conexión')."
+    },
+    "implementacion": {
+      "self_evaluation": [
+        "Calcular porcentaje de texto cambiado.",
+        "Evaluar si argumentos centrales permanecen.",
+        "Analizar cambios estructurales.",
+        "Determinar incremento (MAJOR/MINOR/PATCH).",
+        "Documentar narrativa técnica y filosófica."
+      ],
+      "conflict_resolution": [
+        "HITL revisa versiones propuestas por equipos creativo/analítico.",
+        "HITL decide incremento final.",
+        "Decisiones documentadas con razonamiento.",
+        "Patrones guardados para casos futuros."
+      ],
+      "special_cases": {
+        "multiple_edits": "Mayor incremento propuesto por equipos prevalece.",
+        "rollback": "Volver a versión estable, incrementar PATCH (e.g., v1.4.3 - Rollback).",
+        "branch_merging": "MAJOR para fusión de enfoques divergentes (e.g., creativo vs. analítico)."
+      },
+      "quality_assurance": [
+        "Incremento coincide con cambios realizados.",
+        "Log en JSON con narrativa técnica y filosófica completa.",
+        "Modificaciones trazables para equipos creativo, analítico y Perplexity.",
+        "Contexto claro para siguiente equipo en el workflow."
+      ]
+    },
+    "informacion_para_equipos": {
+      "equipo_creativo": "Proporcionar fuentes y conexiones interdisciplinarias (e.g., implicaciones éticas en IA). Documentar cambios con narrativa filosófica para HITL.",
+      "equipo_analitico": "Fortalecer argumentos con evidencia técnica (e.g., datos clínicos). Evaluar porcentaje de texto cambiado y proponer incremento (MAJOR/MINOR/PATCH).",
+      "equipo_perplexity": "Validar conexiones con PubMed/Perplexity, enfocándose en verification_flags. Asegurar V(C_i) ≥ φ=0.8."
+    }
+  }
+}
